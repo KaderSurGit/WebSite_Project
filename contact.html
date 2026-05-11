@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact / About - EFREI Computer Science</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="efrei-logo.png" alt="EFREI Paris" class="logo-badge" />
+        <div class="logo-text">
+          <strong>EFREI Paris</strong>
+          <span>Computer Science Department</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding:3rem 1.5rem;">
+    <h1>Contact &amp; About Us</h1>
+    <p>Get in touch with the department or learn more about the team behind this project.</p>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Send us a message</h2>
+
+      <form id="contact-form" novalidate style="max-width:640px; margin-top:1.5rem;">
+
+        <fieldset>
+          <legend>Your information</legend>
+
+          <div class="form-group">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Marie Dupont" />
+            <p class="form-error" id="error-name">Please enter your name (at least 2 characters).</p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+            <p class="form-error" id="error-email">Please enter a valid email address.</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your message</legend>
+
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <select id="subject" name="subject">
+              <option value="">-- Select a topic --</option>
+              <option value="admissions">Admissions</option>
+              <option value="courses">Course information</option>
+              <option value="internship">Internship / partnership</option>
+              <option value="other">Other</option>
+            </select>
+            <p class="form-error" id="error-subject">Please select a subject.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Write your message here…"></textarea>
+            <p class="form-error" id="error-message">Your message must be at least 10 characters long.</p>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Send message</button>
+
+        <div class="form-success" id="form-success">
+          ✅ Thank you! Your message has been sent successfully. We will reply within 2 business days.
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+
+  <!-- DEPARTMENT INFO -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Department address</h2>
+      <address style="font-style:normal; line-height:2;">
+        <strong>EFREI Paris</strong><br />
+        30-32, avenue de la République<br />
+        94800 Villejuif - France<br />
+        <a href="mailto:info@efrei.fr">info@efrei.fr</a><br />
+        +33 (0)1 46 77 46 77
+      </address>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2025-2026 EFREI Paris - Computer Science Department. TI402 Project.</p>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="contact.html">About us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
